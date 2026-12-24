@@ -1,0 +1,34 @@
+{
+  "number": 689,
+  "repo": "linrock/math-proofs",
+  "path": "erdos-689",
+  "commit": "54f272582dd71321ab9d458663d675edd3d0a463",
+  "entry": "PALOMAR-2026-09-20-000002",
+  "entry_digest": "490d0fd61d4745cef51fe4384031a8ad2a36fec21d60680e7b75c87f370bd55a",
+  "lean_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "theorems": [
+    "Erdos689.Palomar.eventual_double_cover"
+  ],
+  "definitions": [],
+  "controls": 2,
+  "reports": [
+    "Erdos689.Palomar.eventual_double_cover",
+    "Erdos689.erdos_689_original_statement",
+    "Erdos689.officialStatement_unconditional",
+    "Erdos689.uniformLocalizedThreePrimeMajorArcLowerBound_unconditional",
+    "Erdos689.actualMajorArcExactCanonicalCenterReindex_unconditional",
+    "Review689.erdos_689",
+    "Review689.pair_iff",
+    "Review689.web_residues",
+    "Review689.neg_spec",
+    "Review689.hit_iff",
+    "Review689.crt_hit_pattern",
+    "Review689.cover_iff_progression",
+    "Review689.repeated_blocks"
+  ],
+  "fc_commit": "5f2098d5aa4410777edbbc2d49b5b8671eec7835",
+  "catalogue": {
+    "FormalConjectures/ErdosProblems/689.lean": "a376b5e60e060adc83253b39c1e4aa6ab2555d12c835cd5710088d8afc8ac74d"
+  }
+}
